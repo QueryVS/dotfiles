@@ -1,0 +1,233 @@
+[
+  {
+    "settings": {
+      "disableAll": false,
+      "exposeIframes": false,
+      "exposeStyleName": false,
+      "keepAlive": 0,
+      "keepAliveIdle": false,
+      "newStyleAsUsercss": true,
+      "openEditInWindow": false,
+      "openEditInWindow.popup": false,
+      "patchCsp": false,
+      "show-badge": true,
+      "styleViaASS": false,
+      "styleViaXhr": false,
+      "urlInstaller": true,
+      "windowPosition": {},
+      "compactWidth": 850,
+      "config.autosave": true,
+      "schemeSwitcher.enabled": "system",
+      "schemeSwitcher.nightStart": "18:00",
+      "schemeSwitcher.nightEnd": "06:00",
+      "popup.enabledFirst": true,
+      "popup.stylesFirst": true,
+      "popup.autoResort": false,
+      "popup.borders": false,
+      "popup.findSort": "w",
+      "manage.onlyEnabled": false,
+      "manage.onlyLocal": false,
+      "manage.onlyUsercss": false,
+      "manage.onlyEnabled.invert": false,
+      "manage.onlyLocal.invert": false,
+      "manage.onlyUsercss.invert": false,
+      "manage.actions.expanded": false,
+      "manage.backup.expanded": true,
+      "manage.filters.expanded": true,
+      "manage.links.expanded": true,
+      "manage.minColumnWidth": 750,
+      "manage.newUI": true,
+      "manage.newUI.favicons": true,
+      "manage.newUI.faviconsGray": false,
+      "manage.newUI.targets": 3,
+      "manage.newUI.sort": "title,asc",
+      "manage.searchMode": "meta",
+      "editor.options": {},
+      "editor.toc.expanded": false,
+      "editor.options.expanded": true,
+      "editor.options.style.expanded": true,
+      "editor.lint.expanded": true,
+      "editor.publish.expanded": true,
+      "editor.lineWrapping": true,
+      "editor.smartIndent": true,
+      "editor.indentWithTabs": false,
+      "editor.tabSize": 4,
+      "editor.keyMap": "default",
+      "editor.theme": "rubyblue",
+      "editor.beautify": {
+        "selector_separator_newline": true,
+        "newline_before_open_brace": false,
+        "newline_after_open_brace": true,
+        "newline_between_properties": true,
+        "newline_before_close_brace": true,
+        "newline_between_rules": false,
+        "preserve_newlines": true,
+        "end_with_newline": false,
+        "indent_conditional": true,
+        "indent_mozdoc": true,
+        "space_around_combinator": true,
+        "space_around_cmp": false
+      },
+      "editor.beautify.hotkey": "",
+      "editor.lintDelay": 300,
+      "editor.linter": "csslint",
+      "editor.lintReportDelay": 500,
+      "editor.matchHighlight": "token",
+      "editor.autoCloseBrackets": true,
+      "editor.autocompleteOnTyping": false,
+      "editor.contextDelete": false,
+      "editor.selectByTokens": true,
+      "editor.arrowKeysTraverse": true,
+      "editor.appliesToLineWidget": true,
+      "editor.autosaveDraft": 10,
+      "editor.livePreview": true,
+      "editor.livePreview.delay": 0.2,
+      "editor.targetsFirst": true,
+      "editor.colorpicker": true,
+      "editor.colorpicker.hexUppercase": false,
+      "editor.colorpicker.hotkey": "",
+      "editor.colorpicker.color": "",
+      "editor.colorpicker.maxHeight": 300,
+      "hotkey._execute_browser_action": "",
+      "hotkey.openManage": "",
+      "hotkey.styleDisableAll": "",
+      "sync.enabled": "none",
+      "iconset": -1,
+      "badgeDisabled": "#8B0000",
+      "badgeNormal": "#006666",
+      "headerWidth.edit": 280,
+      "headerWidth.install": 280,
+      "headerWidth.manage": 280,
+      "popup.search.globals": false,
+      "popupWidth": 246,
+      "popupWidthMax": 280,
+      "updateInterval": 24,
+      "updateOnlyEnabled": false
+    },
+    "order": {
+      "main": [],
+      "prio": []
+    }
+  },
+  {
+    "enabled": true,
+    "installDate": 1722342245678,
+    "name": "chatgpt",
+    "sections": [
+      {
+        "code": "body {\n    background-color: #213A3B;\n    color: #b8b8b8;\n}\n\n/* Üst Panel (Başlık ve Navigasyon) */\nheader, nav {\n    background-color: #001414; /* Üst panel arka plan rengi */\n    color: #ffffff; /* Üst panel yazı rengi */\n    border-bottom: 2px solid #444444; /* Üst panel alt sınır */\n    padding: 10px; /* Üst panel iç boşluk */\n}\n\n\n/* Ana İçerik Alanı */\nmain {\n    background-color: #213A3B; /* Ana içerik arka plan rengi */\n    color: #d3d3d3; /* Ana içerik yazı rengi */\n    padding: 20px; /* Ana içerik iç boşluk */\n}\nhtml.dark #thread-bottom-container * {\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\n\n/* Bağlantılar */\na {\n    color: #cfcfcf; /* Bağlantı yazı rengi */\n}\n\na:hover {\n    color: #cfcfcf; /* Bağlantı üzerine gelince yazı rengi */\n}\nstrong{\n    color: #c2c2c2;\n}\nol::marker, ul::marker, li::marker {\n    color: #c2c2c2;\n}\n/* Başlıklar */\nh1, h2, h3, h4, h5, h6, ol, ul, li, p {\n    color: #cfcfcf; /* Başlık yazı rengi */\n}\n\n",
+        "urlPrefixes": [
+          "https://chatgpt.com/"
+        ]
+      }
+    ],
+    "updateDate": 1769739494063,
+    "_id": "9bf69fa0-89fb-457d-915c-8a77321d6f45",
+    "_rev": 1773555712330,
+    "id": 1
+  },
+  {
+    "enabled": true,
+    "installDate": 1765255681360,
+    "name": "chat.deepseek.com/a/chat/s/3dcdc851-a752-4b5f-8326-5e246b44a3e7",
+    "sections": [
+      {
+        "code": "body {\n    background-color: #213A3B;\n    color: #b8b8b8;\n}\n\n/* Üst Panel (Başlık ve Navigasyon) */\nheader, nav {\n    background-color: #001414; /* Üst panel arka plan rengi */\n    color: #ffffff; /* Üst panel yazı rengi */\n    border-bottom: 2px solid #444444; /* Üst panel alt sınır */\n    padding: 10px; /* Üst panel iç boşluk */\n}\n\n\n/* Ana İçerik Alanı */\nmain {\n    background-color: #213A3B; /* Ana içerik arka plan rengi */\n    color: #d3d3d3; /* Ana içerik yazı rengi */\n    padding: 20px; /* Ana içerik iç boşluk */\n}\nhtml .d72636e2 * {\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\n\n/* Bağlantılar */\na {\n    color: #cfcfcf; /* Bağlantı yazı rengi */\n}\n\na:hover {\n    color: #cfcfcf; /* Bağlantı üzerine gelince yazı rengi */\n}\nstrong{\n    color: #c2c2c2;\n}\nol::marker, ul::marker, li::marker {\n    color: #c2c2c2;\n}\n/* Başlıklar */\nh1, h2, h3, h4, h5, h6, ol, ul, li, p {\n    color: #cfcfcf; /* Başlık yazı rengi */\n}\n\n",
+        "urlPrefixes": [
+          "https://chat.deepseek.com/"
+        ]
+      }
+    ],
+    "updateDate": 1765255912408,
+    "_id": "419ecdfb-46cc-4953-8b5b-399e2cd59f94",
+    "_rev": 1765255912409,
+    "id": 4
+  },
+  {
+    "enabled": true,
+    "installDate": 1769100865668,
+    "name": "claude.ai",
+    "sections": [
+      {
+        "code": "body {\n    background-color: #213A3B;\n    color: #b8b8b8;\n}\n\n/* Üst Panel (Başlık ve Navigasyon) */\nheader, nav {\n    background-color: #001414; /* Üst panel arka plan rengi */\n    color: #ffffff; /* Üst panel yazı rengi */\n    border-bottom: 2px solid #444444; /* Üst panel alt sınır */\n    padding: 10px; /* Üst panel iç boşluk */\n}\n\n\n/* Ana İçerik Alanı */\nmain {\n    background-color: #213A3B; /* Ana içerik arka plan rengi */\n    color: #d3d3d3; /* Ana içerik yazı rengi */\n    padding: 20px; /* Ana içerik iç boşluk */\n}\ndiv .relative {\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\ndiv .bg-bg-100 {\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\n\n\n/* Bağlantılar */\na {\n    color: #cfcfcf; /* Bağlantı yazı rengi */\n}\n\na:hover {\n    color: #cfcfcf; /* Bağlantı üzerine gelince yazı rengi */\n}\nstrong{\n    color: #c2c2c2;\n}\nol::marker, ul::marker, li::marker {\n    color: #c2c2c2;\n}\n/* Başlıklar */\nh1, h2, h3, h4, h5, h6, ol, ul, li, p {\n    color: #cfcfcf; /* Başlık yazı rengi */\n}\n\n",
+        "urlPrefixes": [
+          "https://claude.ai/"
+        ]
+      }
+    ],
+    "updateDate": 1769102182164,
+    "_id": "5c3de0bf-1553-4d17-b776-7fea6edc1b95",
+    "_rev": 1769102182164,
+    "id": 5
+  },
+  {
+    "enabled": true,
+    "installDate": 1769102336853,
+    "name": "gemini.google.com/app",
+    "sections": [
+      {
+        "code": "body {\n    background-color: #213A3B;\n    color: #b8b8b8;\n}\n\n/* Üst Panel (Başlık ve Navigasyon) */\nheader, nav {\n    background-color: #001414; /* Üst panel arka plan rengi */\n    color: #ffffff; /* Üst panel yazı rengi */\n    border-bottom: 2px solid #444444; /* Üst panel alt sınır */\n    padding: 10px; /* Üst panel iç boşluk */\n}\n\n\n/* Ana İçerik Alanı */\nchat-app {\n    background-color: #213A3B; /* Ana içerik arka plan rengi */\n    color: #d3d3d3; /* Ana içerik yazı rengi */\n    padding: 10px; /* Ana içerik iç boşluk */\n}\ndiv .avatar-gutter{\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\ndiv .response-container-content{\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\ndiv .response-container{\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\ndiv .response-container-footer * {\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\ninfinite-scroller .chat-history * {\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\ndiv .section-bottom-container * {\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\ninput:-webkit-autofill,\ntextarea:-webkit-autofill,\nselect:-webkit-autofill{\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\n\n\n*:before, *:after {\n    background-color: none !important; /* Kırmızı */\n    background-image: none !important;    /* Gradient varsa sil */\n    border-color: none !important;    /* Yeşil */\n    /* Eğer o çizgi bunlardan biriyse, şimdi kırmızı veya yeşil oldu */\n}\na {\n    color: #cfcfcf; /* Bağlantı yazı rengi */\n}\n\na:hover {\n    color: #cfcfcf; /* Bağlantı üzerine gelince yazı rengi */\n}\nstrong{\n    color: #c2c2c2;\n}\nol::marker, ul::marker, li::marker {\n    color: #c2c2c2;\n}\n/* Başlıklar */\nh1, h2, h3, h4, h5, h6, ol, ul, li, p {\n    color: #cfcfcf; /* Başlık yazı rengi */\n}\n",
+        "urlPrefixes": [
+          "https://gemini.google.com"
+        ]
+      }
+    ],
+    "updateDate": 1769152235269,
+    "_id": "9e65a750-2c23-47ec-94cd-b507dc5e35b4",
+    "_rev": 1769156456517,
+    "id": 6
+  },
+  {
+    "enabled": true,
+    "installDate": 1769739517845,
+    "name": "general text",
+    "sections": [
+      {
+        "code": "\n/* Ana İçerik Alanı */\nmain,\ndiv,\nbody {\n    color: #A8A8A8;\n    /* Ana içerik yazı rengi */\n}\nhtml.dark #thread-bottom-container * {\n    color: #A8A8A8 !important;\n}\n\n/* Bağlantılar */\na {\n    color: #A8A8A8;\n    /* Bağlantı yazı rengi */\n}\n\na:hover {\n    color: #c9c9c9;\n    /* Bağlantı üzerine gelince yazı rengi */\n}\nstrong {\n    color: #c9c9c9;\n}\nol::marker,\nul::marker,\nli::marker {\n    color: #c9c9c9;\n}\n/* Başlıklar */\nh1,\nh2,\nh3,\nh4,\nh5,\nh6,\nol,\nul,\nli,\np,\ndiv,\nbody {\n    color: #A8A8A8;\n    /* Başlık yazı rengi */\n}",
+        "urlPrefixes": [
+          "https://prometheus.io",
+          "https://kubernetes.io",
+          "https://grafana.com"
+        ]
+      }
+    ],
+    "updateDate": 1774320387244,
+    "_id": "59431ba9-77b4-49f1-8744-0ed2c545c544",
+    "_rev": 1774320387244,
+    "id": 7
+  },
+  {
+    "enabled": true,
+    "installDate": 1772441206816,
+    "name": "grok.com",
+    "sections": [
+      {
+        "code": "body {\n    background-color: #213A3B;\n    color: #b8b8b8;\n}\n\n/* Üst Panel (Başlık ve Navigasyon) */\nheader, nav {\n    background-color: #001414; /* Üst panel arka plan rengi */\n    color: #ffffff; /* Üst panel yazı rengi */\n    border-bottom: 2px solid #444444; /* Üst panel alt sınır */\n    padding: 10px; /* Üst panel iç boşluk */\n}\n\n\n/* Ana İçerik Alanı */\nmain {\n    background-color: #213A3B; /* Ana içerik arka plan rengi */\n    color: #d3d3d3; /* Ana içerik yazı rengi */\n    padding: 20px; /* Ana içerik iç boşluk */\n}\nhtml.dark #thread-bottom-container * {\n    color: #d3d3d3 !important;\n    background-color: #213A3B !important;\n}\n\n/* Bağlantılar */\na {\n    color: #cfcfcf; /* Bağlantı yazı rengi */\n}\n\na:hover {\n    color: #cfcfcf; /* Bağlantı üzerine gelince yazı rengi */\n}\nstrong{\n    color: #c2c2c2;\n}\nol::marker, ul::marker, li::marker {\n    color: #c2c2c2;\n}\n/* Başlıklar */\nh1, h2, h3, h4, h5, h6, ol, ul, li, p {\n    color: #cfcfcf; /* Başlık yazı rengi */\n}\n",
+        "urlPrefixes": [
+          "https://grok.com"
+        ]
+      }
+    ],
+    "updateDate": 1775452825922,
+    "_id": "1e7e3eb0-8db3-481f-bbe4-fb3fbfd31cc8",
+    "_rev": 1775452825922,
+    "id": 8
+  },
+  {
+    "enabled": true,
+    "installDate": 1773555729248,
+    "name": "teams.cloud.microsoft",
+    "sections": [
+      {
+        "code": "\n\n\n/* Bağlantılar */\nbody,div {\n    color: #cfcfcf; /* Bağlantı yazı rengi */\n}\n\n\n/* Bağlantılar */\na {\n    color: #cfcfcf; /* Bağlantı yazı rengi */\n}\n\na:hover {\n    color: #cfcfcf; /* Bağlantı üzerine gelince yazı rengi */\n}\nstrong{\n    color: #c2c2c2;\n}\nol::marker, ul::marker, li::marker {\n    color: #c2c2c2;\n}\n/* Başlıklar */\nh1, h2, h3, h4, h5, h6, ol, ul, li, p {\n    color: #cfcfcf; /* Başlık yazı rengi */\n}\n\n",
+        "urlPrefixes": [
+          "https://teams.cloud.microsoft"
+        ]
+      }
+    ],
+    "updateDate": 1773556524102,
+    "_id": "1598343a-e1d5-467f-9068-ea60e36bc2a2",
+    "_rev": 1773556524102,
+    "id": 9
+  }
+]
