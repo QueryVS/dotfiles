@@ -1,0 +1,52 @@
+# General setting
+autodetach on
+startup_message off
+deflogin on
+nethack off
+vbell off
+altscreen on
+defscrollback 1000
+
+# named session for user
+sessionname $USER
+
+# logging 
+logfile /var/log/screen_logs/screenlog.$USER
+log on
+
+# session re-start from SSH (save session)
+screen -D -R
+
+# panel
+hardstatus off
+hardstatus alwayslastline
+#hardstatus string '%{= kG}[%{G}%H%{g}][%?%{g}%1`%?%?%{b}%2`%?%?%{r}%3`%?%{kG} %?%{w}%4`%?%?%{b}%5`%?%?%{r}%6`%?%?%{rW}%7`%?%{kG}][%= %{=kw}%?%-Lw%?%{r}(%{W}%n*%f%t%?(%u)%?%{r})%{w}%?%+Lw%?%?%= %{g}][%{B}%Y-%m-%d %{W}%c%{g}]'
+hardstatus string '%{= kG}[%{G}%H%{g}][%?%{g}%1`%?%?%{b}%2`%?%?%{r}%3`%?%{kG} %?%{w}%4`%?%?%{b}%5`%?%?%{r}%6`%?%?%{rW}%7`%?%{kG}][%= %{=kw}%?%-Lw%?%{r}(%{W}%n*%f%t%?(%u)%?%{r})%{w}%?%+Lw%?%?%= %{g}][%{B}%Y-%m-%d %{W}%c%{g}]'
+
+# color
+windowlist string "%4n %h%=%f"
+term screen-256color
+
+# tabs and settings, open with this settings
+screen -t monitoring -d -m bash -c "tmux new-session \; send-keys 'top -u $USER' C-m\; split-window -h \; send-keys 'neofetch;cd /proc' C-m\; split-window -v \; send-keys 'df -h' C-m\; split-window -v \; send-keys 'free -m' C-m\;"
+screen -t file -d -m bash -c "tmux new-session \; split-window -v \; split-window -h \;"
+screen -t project -d -m bash -c "tmux new-session \; split-window -v \; split-window -h \;"
+screen -t filesystem -d -m bash -c "tmux new-session \; split-window -v \; split-window -h \;"
+screen -t disk -d -m bash -c "tmux new-session \; split-window -h \; send-keys 'cd /dex' C-m\; split-window -h \; send-keys 'cd /dex' C-m\;"
+screen -t connections -d -m bash -c "tmux new-session \; split-window -v \; send-keys 'ip addr' C-m\; split-window -h \; send-keys 'ip ro' C-m\;"
+screen -t qemu -d -m bash -c "tmux new-session \; send-keys 'cd /dex/Qemu' C-m\; split-window -h \; send-keys 'cd /dex/Qemu' C-m\; split-window -v \; send-keys 'cd /dex/Qemu' C-m\; split-window -v \; send-keys 'cd /dex/Qemu' C-m\; split-window -v \; send-keys 'cd /dex/Qemu' C-m\;"
+screen -t s1 -d -m bash -c "tmux new-session \; split-window -h \;"
+screen -t s2 -d -m bash -c "tmux"
+screen -t s3 -d -m bash -c "tmux"
+
+# TODO : edit this area
+bind f eval "hardstatus ignore"
+bind F eval "hardstatus alwayslastline"
+
+# TODO : edit this area
+bind -c selectHighs 0 select 10
+bind -c selectHighs 1 select 11
+bind -c selectHighs 2 select 12
+bind -c selectHighs 3 select 13
+bind -c selectHighs 4 select 14
+bind -c selectHighs 5 select 15

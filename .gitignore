@@ -1,0 +1,7 @@
+*.swp.*
+*.save.*
+
+*.o
+build
+
+

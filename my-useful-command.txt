@@ -1,0 +1,3 @@
+
+cat syslog | grep BOOT_IMAGE | less
+
